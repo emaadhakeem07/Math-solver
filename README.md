@@ -10,3 +10,7 @@ A Flutter app that reads a maths expression from a photo and solves it.
 
 ## Run it
     flutter pub get
+    flutter run
+
+## Build it for android
+    flutter build apk --release
