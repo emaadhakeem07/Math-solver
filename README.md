@@ -4,8 +4,10 @@ A Flutter app that reads a maths expression from a photo and solves it.
 
 ## Screenshots
 
-![](img/p1.jpeg)
-![](img.p2.jpeg)
+<p>
+  <img src="img/p1.png" width="180" alt="Home screen">
+  <img src="img/p2.png" width="180" alt="Solved expression">
+</p>
 
 ## Features
 - Take a photo or pick one from the gallery
